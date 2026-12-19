@@ -1,7 +1,4 @@
-<a href="https://haichaowa.github.io/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./night.webp">
-  <img src="./day.webp" width="100%" alt="你好，我是海屿阿猫。一个背着橙色背包的旅人站在海边的草坡上。">
-</picture></a>
+<a href="https://haichaowa.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haichaowa/haichaowa/main/night.webp"><img src="https://raw.githubusercontent.com/haichaowa/haichaowa/main/day.webp" width="100%" alt="海屿阿猫的个人主页，点击横幅看海"></picture></a>
 
 ### 你好，我是海屿阿猫，叫我海屿就好。
 
